@@ -1,0 +1,16 @@
+/* h1{
+    color: red !important;
+    background-color: black;
+} */
+
+form,label{
+    padding: 10px;
+}
+button{
+    display: block;
+    padding: 5px 10px;
+    border-radius: 8px !important;
+    border: none;
+    color: white;
+    background-color: green;
+}

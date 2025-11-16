@@ -1,0 +1,4 @@
+Handling Events
+1.onclick()
+2.onchange()
+3.onsubmit()
